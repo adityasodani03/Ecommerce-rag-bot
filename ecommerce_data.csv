@@ -1,0 +1,61 @@
+full_name,city,country,order_date,order_status,product_name,category,quantity,item_price
+John Smith,New York,USA,2024-12-01,Delivered,Bluetooth Headphones,Electronics,2,25.99
+John Smith,New York,USA,2024-12-01,Delivered,USB-C Charger,Electronics,1,89.99
+Alice Brown,London,UK,2024-12-02,Shipped,USB-C Charger,Electronics,1,89.99
+Raj Patel,Mumbai,India,2024-12-03,Pending,Gaming Monitor,Electronics,1,199.99
+Sara Lee,Seoul,South Korea,2024-12-04,Delivered,Laptop Stand,Accessories,1,59.99
+Ahmed Ali,Dubai,UAE,2024-12-05,Delivered,Portable Power Bank,Electronics,1,39.99
+Ahmed Ali,Dubai,UAE,2024-12-05,Delivered,Bluetooth Headphones,Electronics,1,25.99
+Michael Johnson,Chicago,USA,2024-12-06,Shipped,Wireless Earbuds,Electronics,2,79.99
+Emma Wilson,Manchester,UK,2024-12-07,Pending,Fitness Tracker,Electronics,1,129.99
+David Miller,Toronto,Canada,2024-12-08,Delivered,Leather Wallet,Accessories,1,29.99
+Sophia Martinez,Madrid,Spain,2024-12-09,Shipped,Sunglasses,Accessories,2,24.99
+Daniel Garcia,Barcelona,Spain,2024-12-10,Delivered,Office Chair,Furniture,1,159.99
+John Smith,New York,USA,2024-12-11,Pending,Desk Lamp,Furniture,1,27.99
+Alice Brown,London,UK,2024-12-12,Delivered,Water Bottle,Accessories,3,14.99
+Raj Patel,Mumbai,India,2024-12-13,Shipped,Trail Running Shoes,Footwear,1,74.99
+Sara Lee,Seoul,South Korea,2024-12-14,Delivered,Casual Sneakers,Footwear,1,64.99
+Ahmed Ali,Dubai,UAE,2024-12-15,Pending,Hiking Boots,Footwear,1,119.99
+Michael Johnson,Chicago,USA,2024-12-16,Delivered,Yoga Mat,Sports,2,21.99
+Emma Wilson,Manchester,UK,2024-12-17,Shipped,Dumbbell Set,Sports,1,89.99
+David Miller,Toronto,Canada,2024-12-18,Delivered,Resistance Bands,Sports,1,18.99
+Sophia Martinez,Madrid,Spain,2024-12-19,Pending,Tennis Racket,Sports,1,99.99
+Daniel Garcia,Barcelona,Spain,2024-12-20,Delivered,Travel Backpack,Accessories,1,54.99
+Olivia Anderson,Stockholm,Sweden,2024-12-21,Shipped,Bluetooth Headphones,Electronics,1,25.99
+Liam Thompson,Sydney,Australia,2024-12-22,Delivered,USB-C Charger,Electronics,2,89.99
+Noah Robinson,Auckland,New Zealand,2024-12-23,Pending,Laptop Stand,Accessories,1,59.99
+Ava Kim,Busan,South Korea,2024-12-24,Delivered,Gaming Monitor,Electronics,1,199.99
+Ethan Park,Incheon,South Korea,2024-12-25,Shipped,Portable Power Bank,Electronics,2,39.99
+Lucas Silva,São Paulo,Brazil,2024-12-26,Delivered,Wireless Earbuds,Electronics,1,79.99
+Mateo Rodriguez,Bogotá,Colombia,2024-12-27,Pending,Fitness Tracker,Electronics,1,129.99
+Isabella Rossi,Milan,Italy,2024-12-28,Delivered,Leather Wallet,Accessories,1,29.99
+John Smith,New York,USA,2024-12-01,Delivered,Bluetooth Headphones,Electronics,2,25.99
+John Smith,New York,USA,2024-12-01,Delivered,USB-C Charger,Electronics,1,89.99
+Alice Brown,London,UK,2024-12-02,Shipped,USB-C Charger,Electronics,1,89.99
+Raj Patel,Mumbai,India,2024-12-03,Pending,Gaming Monitor,Electronics,1,199.99
+Sara Lee,Seoul,South Korea,2024-12-04,Delivered,Laptop Stand,Accessories,1,59.99
+Ahmed Ali,Dubai,UAE,2024-12-05,Delivered,Portable Power Bank,Electronics,1,39.99
+Ahmed Ali,Dubai,UAE,2024-12-05,Delivered,Bluetooth Headphones,Electronics,1,25.99
+Michael Johnson,Chicago,USA,2024-12-06,Shipped,Wireless Earbuds,Electronics,2,79.99
+Emma Wilson,Manchester,UK,2024-12-07,Pending,Fitness Tracker,Electronics,1,129.99
+David Miller,Toronto,Canada,2024-12-08,Delivered,Leather Wallet,Accessories,1,29.99
+Sophia Martinez,Madrid,Spain,2024-12-09,Shipped,Sunglasses,Accessories,2,24.99
+Daniel Garcia,Barcelona,Spain,2024-12-10,Delivered,Office Chair,Furniture,1,159.99
+John Smith,New York,USA,2024-12-11,Pending,Desk Lamp,Furniture,1,27.99
+Alice Brown,London,UK,2024-12-12,Delivered,Water Bottle,Accessories,3,14.99
+Raj Patel,Mumbai,India,2024-12-13,Shipped,Trail Running Shoes,Footwear,1,74.99
+Sara Lee,Seoul,South Korea,2024-12-14,Delivered,Casual Sneakers,Footwear,1,64.99
+Ahmed Ali,Dubai,UAE,2024-12-15,Pending,Hiking Boots,Footwear,1,119.99
+Michael Johnson,Chicago,USA,2024-12-16,Delivered,Yoga Mat,Sports,2,21.99
+Emma Wilson,Manchester,UK,2024-12-17,Shipped,Dumbbell Set,Sports,1,89.99
+David Miller,Toronto,Canada,2024-12-18,Delivered,Resistance Bands,Sports,1,18.99
+Sophia Martinez,Madrid,Spain,2024-12-19,Pending,Tennis Racket,Sports,1,99.99
+Daniel Garcia,Barcelona,Spain,2024-12-20,Delivered,Travel Backpack,Accessories,1,54.99
+Olivia Anderson,Stockholm,Sweden,2024-12-21,Shipped,Bluetooth Headphones,Electronics,1,25.99
+Liam Thompson,Sydney,Australia,2024-12-22,Delivered,USB-C Charger,Electronics,2,89.99
+Noah Robinson,Auckland,New Zealand,2024-12-23,Pending,Laptop Stand,Accessories,1,59.99
+Ava Kim,Busan,South Korea,2024-12-24,Delivered,Gaming Monitor,Electronics,1,199.99
+Ethan Park,Incheon,South Korea,2024-12-25,Shipped,Portable Power Bank,Electronics,2,39.99
+Lucas Silva,São Paulo,Brazil,2024-12-26,Delivered,Wireless Earbuds,Electronics,1,79.99
+Mateo Rodriguez,Bogotá,Colombia,2024-12-27,Pending,Fitness Tracker,Electronics,1,129.99
+Isabella Rossi,Milan,Italy,2024-12-28,Delivered,Leather Wallet,Accessories,1,29.99

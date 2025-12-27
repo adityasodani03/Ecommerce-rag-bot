@@ -1,0 +1,13 @@
+mysql-connector-python
+pandas
+langchain
+chromadb
+openai
+python-dotenv
+sqlalchemy
+streamlit
+langchain-community
+sentence-transformers
+huggingface-hub
+transformers
+langchain-core
